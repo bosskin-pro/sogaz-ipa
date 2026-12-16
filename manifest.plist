@@ -13,6 +13,22 @@
 					<key>url</key>
 					<string>https://github.com/bosskin-pro/sogaz-ipa/releases/download/v3.13.2/sogaz.3.13.2.ipa</string>
 				</dict>
+				<dict>
+					<key>kind</key>
+					<string>display-image</string>
+					<key>needs-shine</key>
+					<false/>
+					<key>url</key>
+					<string>https://bosskin.ru/app-icons/sogaz.png</string>
+				</dict>
+				<dict>
+					<key>kind</key>
+					<string>full-size-image</string>
+					<key>needs-shine</key>
+					<false/>
+					<key>url</key>
+					<string>https://bosskin.ru/app-icons/sogaz.png</string>
+				</dict>
 			</array>
 			<key>metadata</key>
 			<dict>
